@@ -55,11 +55,11 @@ class BaseCharacter:
         self._level = value
     @exp.setter
     def exp(self, value):
-        self._validate_negative_value(value, "Level")
+        self._validate_negative_value(value, "Exp")
         self._exp = value
     @max_exp.setter
     def max_exp(self, value):
-        self._validate_negative_value(value, "Level")
+        self._validate_negative_value(value, "MaxExp")
         self._max_exp = value
     @attack.setter
     def attack(self, value):

@@ -1,7 +1,10 @@
-import sys
+def more_subtraction(a, b, c):
 
-print(sys.argv)
+        result = a - b - c
+
+        return result
+
+print(more_subtraction(10, 2, 5))
 
 
-print(sys.argv[0])
-print(sys.argv[1])
+
